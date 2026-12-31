@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shane Zehra | Software engineer</title>
+<meta name="claude:search" content="Portfolio of Shane Zehra, a software engineering student. It presents web, machine learning, database and C++ projects, skills, education and a résumé on an animated navy page with a rotating dotted globe.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1022;--panel:#121a33;--ink:#edf1fb;--muted:#a9b4d0;--line:#27345c;--a:#7fd3f7;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.w{max-width:64rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3rem,10vw,6rem);letter-spacing:-.02em}
+h2{font-size:2rem;margin:5rem 0 1.5rem}
+h2::after{content:"";display:block;width:0;height:3px;background:var(--a);margin-top:.5rem;transition:width .9s .2s}
+h2.in::after{width:4rem}
+a{color:var(--a);text-underline-offset:4px}a:focus-visible{outline:2px solid var(--a);outline-offset:4px}
+nav{display:flex;gap:1.5rem;justify-content:flex-end;padding-top:1.25rem}
+nav a{text-decoration:none;color:var(--ink);background:linear-gradient(var(--a),var(--a)) 0 100%/0 2px no-repeat;transition:background-size .3s}nav a:hover{background-size:100% 2px}
+header{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;min-height:36rem}
+header .t>*{animation:rise .8s both}header .t>:nth-child(2){animation-delay:.15s}header .t>:nth-child(3){animation-delay:.3s}header .t>:nth-child(4){animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+header p{color:var(--muted);margin:.75rem 0;max-width:32rem}header .role{color:var(--a);font-size:1.4rem;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border:1px solid var(--a);border-radius:.5rem;text-decoration:none;font-weight:600;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 24px #7fd3f744}.solid{background:var(--a);color:var(--bg)}
+#globe{width:100%;max-width:28rem;aspect-ratio:1;justify-self:center}
+.band{overflow:hidden;border-block:1px solid var(--line);padding:.9rem 0;white-space:nowrap;color:var(--muted)}
+.band div{display:inline-block;animation:slide 30s linear infinite}.band span{margin-right:3rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+.p{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.5rem;margin-bottom:2rem;transition:border-color .3s,box-shadow .3s}
+.p:hover{border-color:var(--a);box-shadow:0 18px 50px #7fd3f722}
+.shot{display:block;overflow:hidden;border-radius:.6rem}.shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:left top;transition:transform .6s}.p:hover img{transform:scale(1.05)}
+.p:nth-of-type(even) .shot{order:2}
+.p h3{font-size:1.7rem}.p p{color:var(--muted);margin:.6rem 0}.p .tools{color:var(--ink);font-size:.95rem}.p .l a{margin-right:1.25rem}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:0 2rem}
+.more div{border-top:1px solid var(--line);padding:1rem 0;transition:border-color .3s,translate .3s}.more div:hover{border-color:var(--a);translate:6px 0}.more p{color:var(--muted)}
+.time{position:relative;padding-left:1.75rem}.time::before{content:"";position:absolute;left:0;top:.5rem;width:2px;height:0;background:var(--a);transition:height 1.6s}.time.in::before{height:90%}
+.time div{margin-bottom:1.5rem}.time p{color:var(--muted)}
+footer{padding-block:1rem 4rem}
+.js .r{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s,border-color .3s,box-shadow .3s}.js .r.in{opacity:1;transform:none}
+@media(max-width:46rem){header,.p{grid-template-columns:1fr}header{padding-top:2rem}.p:nth-of-type(even) .shot{order:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}.band{white-space:normal}}
+.p p.live{display:inline-flex;align-items:center;gap:.6rem;color:var(--a);font-weight:600;border:1px solid var(--a);border-radius:2rem;padding:.15rem .9rem}.live::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--a);animation:ping 1.8s infinite}@keyframes ping{from{box-shadow:0 0 0 0 #7fd3f7aa}to{box-shadow:0 0 0 .6rem #7fd3f700}}
+.dna{display:flex;justify-content:center;align-items:center;gap:4%;aspect-ratio:16/9;background:var(--bg)}.dna i{width:2px;height:60%;background:var(--line);position:relative;animation:twist 3.5s linear infinite}.dna i::before,.dna i::after{content:"";position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:var(--a);top:-6px}.dna i::after{top:auto;bottom:-6px;background:#fff}@keyframes twist{0%,100%{transform:scaleY(1)}50%{transform:scaleY(-1)}}
+.clip video{display:block;width:100%;max-height:30rem;aspect-ratio:4/5;object-fit:contain}
+.clip.wide video{aspect-ratio:2/1}
+</style></head><body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<nav class="w"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<header class="w"><div class="t">
+<h1>Shane Zehra</h1>
+<p class="role">Software engineering student</p>
+<p>I build machine learning, web and database projects. I study at COMSATS University Islamabad, Lahore Campus, and expect to graduate in 2028.</p>
+<div class="btns"><a class="btn solid" id="cv" href="resume.pdf" download="Shane-Zehra-Resume.pdf">Download résumé</a><a class="btn" href="https://github.com/shanezehra024-creator" target="_blank" rel="noopener">View GitHub</a></div>
+</div><canvas id="globe" aria-hidden="true"></canvas></header>
+<div class="band" aria-label="Skills"><div></div></div>
+<main class="w">
+<h2 id="work">Projects</h2>
+<article class="p r"><div class="shot clip wide"><video src="exo.mp4" poster="exo-poster.jpg" muted loop playsinline autoplay controls aria-label="Exoplanet Hunter demo"></video></div><div>
+<h3>Exoplanet Hunter</h3><p>Planet or false alarm? This app classifies signals from NASA’s Kepler telescope with machine learning, shows why it decided (SHAP), flags unsure cases and simulates the transit.</p><p class="tools">Python, Streamlit</p>
+<div class="l"><a href="https://exoplanet-hunter-nuejkafhkmvakskddcmsyt.streamlit.app/" target="_blank" rel="noopener">Open the app</a><a href="https://github.com/shanezehra024-creator/Exoplanet-Hunter" target="_blank" rel="noopener">View the code</a></div></div></article>
+<article class="p r"><a class="shot" href="https://aq-database-x.onrender.com/" target="_blank" rel="noopener"><img src="alqaim-demo.jpg" alt="Inventory screen with sample data"></a><div>
+<h3>Al Qaim Spare Parts</h3><p class="live">Live and currently in use</p><p>A web app that keeps a spare parts business’s records in one place: inventory, purchases, sales, customers, suppliers, expenses and reports.</p><p class="tools">Web application</p>
+<div class="l"><a href="https://aq-database-x.onrender.com/" target="_blank" rel="noopener">Open the website</a></div></div></article>
+<article class="p r"><a class="shot dna" href="https://crispr-game.vercel.app/" target="_blank" rel="noopener" aria-label="Open One Letter"><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.25s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.75s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-1.25s"></i><i style="animation-delay:-1.5s"></i><i style="animation-delay:-1.75s"></i><i style="animation-delay:-2.0s"></i><i style="animation-delay:-2.25s"></i><i style="animation-delay:-2.5s"></i><i style="animation-delay:-2.75s"></i><i style="animation-delay:-3.0s"></i><i style="animation-delay:-3.25s"></i></a><div>
+<h3>One Letter</h3><p>An early prototype that explains CRISPR to people with no biology background. You follow Zara, a fictional child with sickle cell disease, from her blood cells down to her DNA, then try to make the right cut.</p>
+<p>A second mission shows how bacteria use CRISPR against viruses. Both end with a hard question that has no single right answer.</p>
+<p class="tools">HTML, JavaScript, Three.js. Built with AI assistance (Claude). Not yet reviewed by an expert.</p>
+<div class="l"><a href="https://crispr-game.vercel.app/" target="_blank" rel="noopener">Try the prototype</a></div></div></article>
+<article class="p r"><div class="shot clip"><video src="bakery.mp4" poster="poster.jpg" muted loop playsinline autoplay controls aria-label="Blossom Bakery Run gameplay"></video></div><div>
+<h3>Blossom Bakery Run</h3><p>A 3D endless runner. Pick a bakery character, dodge obstacles, collect ingredients, complete missions and take on the Ghost King.</p><p class="tools">3D browser game</p>
+<div class="l"><a href="https://bakery-run.vercel.app/" target="_blank" rel="noopener">Play the game</a><a href="https://github.com/shanezehra024-creator/Bakery-Run-" target="_blank" rel="noopener">View the code</a></div></div></article>
+<div class="more">
+<div class="r"><h3>AI attendance system</h3><p>Automated recognition and attendance tracking using machine learning. Python.</p></div>
+<div class="r"><h3>AI emotion detector</h3><p>Identifies emotions from user input using machine learning. Python.</p></div>
+<div class="r"><h3>Pharmacy management</h3><p>A database for medicines, inventory, sales and customer records. SQL.</p></div>
+<div class="r"><h3>Food delivery system</h3><p>Console app for ordering and delivery management, inspired by foodpanda. C++.</p></div>
+<div class="r"><h3>Murder mystery game</h3><p>Interactive text mystery played from the command line. C++.</p></div></div>
+<h2 id="about">About</h2>
+<p class="r">I’m interested in where space and medicine meet, such as how spaceflight affects the human body, and I’m open to interdisciplinary work that brings software to these fields.</p>
+<h2>Education</h2>
+<div class="time r">
+<div><h3>COMSATS University Islamabad, Lahore Campus</h3><p>BS Software Engineering, expected 2028</p></div>
+<div><h3>Punjab Group of Colleges</h3><p>Intermediate, FSc Pre-Medical</p></div>
+<div><h3>Lahore Grammar School</h3><p>Matriculation</p></div></div>
+</main>
+<footer class="w" id="contact"><h2>Get in touch</h2><div class="btns"><a class="btn solid" href="mailto:Shane.Zehra024@gmail.com">Shane.Zehra024@gmail.com</a></div></footer>
+<script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sk='Python,C++,Java,SQL,Git,GitHub,Streamlit,SQL Server Management Studio,Cisco Packet Tracer,Proteus'.split(',').map(s=>'<span>'+s+'</span>').join('');
+document.querySelector('.band div').innerHTML=still?sk:sk+sk;
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.r,h2').forEach(e=>o.observe(e))}
+const sc=document.getElementById('stars'),s=sc.getContext('2d'),g=document.getElementById('globe'),x=g.getContext('2d');g.width=g.height=800;
+let S=[];function size(){sc.width=innerWidth;sc.height=innerHeight;S=Array.from({length:90},()=>[Math.random()*innerWidth,Math.random()*innerHeight,Math.random()+.3])}
+const P=Array.from({length:800},(_,i)=>{const y=1-2*(i+.5)/800,r=Math.sqrt(1-y*y),a=i*2.39996;return[Math.cos(a)*r,y,Math.sin(a)*r]});
+function dot(c,a,b,r,o){c.globalAlpha=o;c.beginPath();c.arc(a,b,r,0,7);c.fill()}
+function draw(t){s.clearRect(0,0,sc.width,sc.height);s.fillStyle='#dff4ff';for(const p of S){if(!still){p[1]-=p[2]*.15;if(p[1]<0)p[1]=sc.height}dot(s,p[0],p[1],p[2],.6)}
+x.clearRect(0,0,800,800);x.fillStyle='#7fd3f7';const k=Math.cos(t/6000),n=Math.sin(t/6000);
+for(const [a,b,c] of P){const X=a*k-c*n,Z=a*n+c*k;dot(x,400+X*270,400+(b*.92-Z*.39)*270,2.5+Math.max(0,Z),.55+Z*.4)}
+x.strokeStyle='#7fd3f7';x.globalAlpha=.3;x.beginPath();x.ellipse(400,400,370,120,-.35,0,7);x.stroke();
+const q=t/1800,u=Math.cos(q)*370,v=Math.sin(q)*120;x.fillStyle='#fff';dot(x,400+u*.939+v*.343,400-u*.343+v*.939,9,1);
+if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{size();if(still)draw(0)});size();draw(0);
+const cv=document.getElementById('cv');
+if(window.claude&&claude.use){claude.use('downloads').then(d=>{if(!d){cv.hidden=true;return}cv.onclick=async e=>{e.preventDefault();try{const data=new Blob([Uint8Array.from(atob('JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9naXRodWIuY29tL3NoYW5lemVocmEwMjQtY3JlYXRvcikKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyAxODkuMjYgNzYwLjg4OTggMzQ0LjMzIDc3Mi44ODk4IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3NoYW5lemVocmEwMjQtY3JlYXRvci5naXRodWIuaW8pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMzUzLjM5IDc2MC44ODk4IDUzOS41OSA3NzIuODg5OCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKNiAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9leG9wbGFuZXQtaHVudGVyLW51ZWprYWZoa212YWtza2RkY21zeXQuc3RyZWFtbGl0LmFwcC8pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMjI1LjI1IDQ3Ny44ODk4IDI3MS4zOCA0ODkuODg5OCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKNyAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9naXRodWIuY29tL3NoYW5lemVocmEwMjQtY3JlYXRvci9FeG9wbGFuZXQtSHVudGVyKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDI4MC40NCA0NzcuODg5OCAzMDQuMzQgNDg5Ljg4OTggXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vY3Jpc3ByLWdhbWUudmVyY2VsLmFwcC8pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMzAwLjk4IDM2Mi44ODk4IDM0Ny4xMSAzNzQuODg5OCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKOSAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9iYWtlcnktcnVuLnZlcmNlbC5hcHAvKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDUyNy43NCAzMzIuODg5OCA1NDUuMjc1NiAzNDQuODg5OCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTAgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZ2l0aHViLmNvbS9zaGFuZXplaHJhMDI0LWNyZWF0b3IvQmFrZXJ5LVJ1bi0pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjguMjggMzE5Ljg4OTggOTIuMTggMzMxLjg4OTggXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjExIDAgb2JqCjw8Ci9Bbm5vdHMgWyA0IDAgUiA1IDAgUiA2IDAgUiA3IDAgUiA4IDAgUiA5IDAgUiAxMCAwIFIgXSAvQ29udGVudHMgMTUgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgMTQgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIAogIC9UcmFucyA8PAoKPj4gL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjEyIDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMTQgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iagoxMyAwIG9iago8PAovQXV0aG9yIChcKGFub255bW91c1wpKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjMxMDkwNzE1KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjMxMDkwNzE1KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKFwodW5zcGVjaWZpZWRcKSkgL1RpdGxlIChTaGFuZSBaZWhyYSBSZXN1bWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTQgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyAxMSAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjE1IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDIyNzkKPj4Kc3RyZWFtCkdhdWBUPj9CUT0mOldlRGJbXDNuQyRdKmhkdFZmamg1JGhsSGhOc21dSTo1SiNcOysvYWpCRC0rMjlVUC9kLFhdOmhVQjtVYz9yTEJZSkNzNTA4RjxyY21qVCYtRW5KaTU6cmZTZSUjJkdnMEQqLTNINXUqO2ptOS9gMUJwVSFtYCtdJXMsNlkudV5VbUwoJFVpKigmOSVOISx1YXA1W1ZWTDMkVDE3a2gqX3IjakVmZlBTVl51UkYwclk5cGsqT0xoSjM3dE9rK00xczRYTFVUZW9pMjhqIzt0XDttUGZXVkBPPlY7OmJjNCVTSVJXT1tKRWJWNCkuLi1uJ2tSdDAlPz9iPTIhcGM4JkVRWC40dD0mYU83Z3I2XGc2VGJVVnVnQ3FQMW9lV0o6J1ZQSSQxQEFoWjBkXUg/QjhTTjhmLGMwL05OZE1FSzkxVzhJJVRzYy1dZFMqVkdpNmwiSGkzWDZUW3JjdGMnQVRxNUhpP0MnIjljUmsidU09QzozUkIkMColXGxdJlVFbl8vOUAudERdVi5xOkhDcElvV2Y5ZDVePVkhaXNoUUByTDVSWTtXYyoxMkhaamAnIkVOOGApTmdpNzFhPywyL1YvN3FmcjxhaWYrJDgobVFTN1xXKnBSJDd0W0NZPUoyJ0EmXjhoKVAnazMpbW1CMCY9Q3BhVm07OTJkOEBBcWBpckVRQltMMjtBMSk2S2wxNj9Sczw1XUJkLUtKPlpoQTdvQVFVZHMybDxnV2BKaklISlZRJElqUSdUWypWWUQvSS9rTFdWP0dfUFBcUkFoWFx0OkJIUUxfKEsxckpVXjwpPD8+VFtvIjFgVG8iJEwxY1I7RyhmRylXPWIjL1NIWUdDNGsxPyxsIzNxJEZqZ1UybHJgLFptaTpfNyc9LnFkbEI3W2JEL25PXk9XRV9TaXVYX3FRX2dfXTYyXGBdRFluUk1GWDhrSlk+MyQ3VUxGMyhFdTVwbD09WGpxbT5lb1dGPDIhKlROVyYoaU1tRzU+Rz0wXHEqT1xgNiI7RzIpSEtvR09jPVFmTTdvNGYnZzhYKHNqYkshKlE8KyopO0YtVF8oWF00NzhdNDRoWElpWGIjYFtmdSVzMFNKS3BCTD5yQzRbX2ImY0s4RTxWbEE7UnB0LmcjQC9uRmQ4MHNMKShca0MlI2hhOi9jXDgpP2stWTtpKT8sITZLLCkkI28mPiNFNkJoLDFeZ2dyQFsvQGJaInBQNG9aI1ZIQ2FLM2lRQ1swY2xdSDpyKiNSZjpoTUEmUjonIilUcXEtKWc5ci9JK0xrU1ZCb3EzXDJyTzZDcClEWl1LPTVYTGtRVUFpKG9lTHNGPSgrKzA3SDxOVV1cWHFsXUgmPj5YYDlqO0MjKiMpR3EuPkdhMmlDN1BFaWs+aiItbm9lWCVgbllNVEE1YS0pIychbl1NKlAhQ2Q0YChdKW9wXUlXQWpjLCcvLTtjYigzRTQrbzBuQF9pTDBucGsoIV08Q203Tzc3NVA3SyZlRjovOiFrQ2hlTExRIVgxOl0oXyhFczloQWRQVi8wQ2M+clFSXDNdUUleQm1VTyFRZTEoaERgVjxMJ04pV1NTJ21dX2s+PzdiRGcoWDtzNWVsJj9cZVhPO15yS1pNdCkxb2BAXDZZdExRZGEvJGYjQnRKbVcnSSM8cjkkZFJkIjNUX1FYQiU4YnJdSkBvXEpGI0c1UDZFVmYsQkg7WjY3OGszV2ZpZG5xcWk1LE8+Ll1LckFIJnVhIiVjaTNVOk0raSNVbEQvRyRSKjJPInFTNV9wQCZZN2k8S2FIS1tAS0YobHRpODMrVDNDVzBzY25Nai1IUiVZWDtLYWAqPjtYYDoiJk1OKipAZjo6SDE4bT5vJm1DaS9tSFs5NUhUbHBVal0pXGowQGk9T1JsVWtOaS9BciJLVEVlRHRtTDlwYTYpQVlda3QybW5VX1RuTCJSa0RFY04rYyM5SGY5Ujk8PkA9UF9SUiopQ0s9LTluNGw+JmFbM0oiIU0rX1lzPmQjY3UoaixrJnNMJyY6NzFxZ2MpWShHMl0vMChKRktjXUp1NSIoZChBM1pXaUZ1XEI5c1RcMlIxNk0yR0Q/Zz03LTJVQU4hSTUtMz91XlhNbTwwWSZpJl4vKWRmOkFrZ0NrIi11I1M5OixDKHFuc15pPWAlTlJuPTE+SStNS048IkgtbD0ubXIkOmdkOUEpQGo1OkwvWjsyWS1BYVpJS3NzPmFWTlg7UEhuNWVuMTFbdTZROEkiRkZUNGAzJz4yXSguJk9ZNjUkbFgoYl5qMEVNN2IuJGNNS0xfWXN0Kz8tcGg8PktFPDAkLD1BNkBuSzk+XmMmZVlEQVBRdDRGMCckPy1DUXVCZmg+ZyppS0EtNFRfMmsuRlIsaT9ScCExLi4oPzJGPyM4Rm82LnUmUCMpbU9bRiw9YTU8W2MlZENEbVpYbGZTZkZiVm0kRWBMJ0xibzJzYDc+UD1UTUJwR19IJFlyNTolJkEyKHVuaDpTTk1jaF4kIW8scW5JWy4sVGUmITZQKHNaOSVual5BPy40MFlSMXU4YmxRV1ciTiFtJyM4NSM/UCw1PiZWMj02QiVTXzVvXXBJbVo5VzhURjlRQz1WQmpuST9cNkorUTQ4UzNwaE1kOWspNitySFNAWC8vVUNDWUtFcVBjaydVSEBoMm1kblBIQkZSb0JPIVQoXENFI1xAXHI+X1xoP2VQMFZjXXM4OXI0MmM8JktpSC5kKjhcbmlgdWxJNTxCRysmKUxcS3FrKko7NTovUl5vazhrOFlZJkB0SSNraVFGJGhGa1FAcmYpXjtiQnVCRCleK0sqQ15XaElfa1A2ZEU7JzBLZWQ9ISxscGFlY2ombmdiKD1iWSRKaC9GPz9QMUNwQSprWVgwJ0M3SnI3P0BbMmUmc1l0UEVGOmxSVVRPV2UndXRPXztuZWxkXFdrKytzUS09KWZUWERtZlUpXDZwcSk+X2EkWDdKQHJkImwnUkgvIS4iS3I+S1pFcGlyXjshJipvX0RlLH4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MDkgMDAwMDAgbiAKMDAwMDAwMDY5NiAwMDAwMCBuIAowMDAwMDAwOTA2IDAwMDAwIG4gCjAwMDAwMDExMTEgMDAwMDAgbiAKMDAwMDAwMTI5MCAwMDAwMCBuIAowMDAwMDAxNDcwIDAwMDAwIG4gCjAwMDAwMDE2NjkgMDAwMDAgbiAKMDAwMDAwMTkzMCAwMDAwMCBuIAowMDAwMDAyMDAwIDAwMDAwIG4gCjAwMDAwMDIyODYgMDAwMDAgbiAKMDAwMDAwMjM0NyAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxhYTA1MWRjM2I0NGJlMmJmNzdjYjZjZjA3YzU4YjI4OT48YWEwNTFkYzNiNDRiZTJiZjc3Y2I2Y2YwN2M1OGIyODk+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDEzIDAgUgovUm9vdCAxMiAwIFIKL1NpemUgMTYKPj4Kc3RhcnR4cmVmCjQ3MTgKJSVFT0YK'),c=>c.charCodeAt(0))],{type:'application/pdf'});await d.save({filename:'Shane-Zehra-Resume.pdf',data})}catch(_){cv.textContent='Download didn’t finish. Try again'}}})}
+if(still){document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause()})}
+</script></body></html>
